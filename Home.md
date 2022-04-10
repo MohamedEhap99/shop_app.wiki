@@ -4,7 +4,7 @@ A new Flutter project.
 
 ## Getting Started
 
- Flutter Shop App Using Bloc State Management, Restful API.
+ Flutter Shop App Using Bloc State Management, Restful API, Dio Package , SharedPreferences.
 
 ![Apple iPhone 11 Pro Max Presentation (2)](https://user-images.githubusercontent.com/92197988/162641473-9c854994-43e1-403c-aa8f-c5e885de26a1.png)
 
